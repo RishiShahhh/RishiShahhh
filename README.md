@@ -9,9 +9,11 @@ My professional experience includes developing AI powered applications, automati
 I enjoy exploring new technologies, expanding my technical skills, and finding creative solutions to real world problems. My goal is to continue growing as a software engineer and build innovative and scalable applications.
 
 ## Technical Skills 
-- **Programming Languages:** Python, Java, JavaScript, C, C++, C#, SQL
-- **Development Tools:** Git, GitHub, Linux
-- **Areas of Interest:** Full Stack Development, Software Engineering, Systems Programming
+- Languages: Python, Java, JavaScript, C, C++, C#, SQL
+- Frameworks: React, Node.js, Spring Boot, Django
+- Databases: MySQL, PostgreSQL, MongoDB
+- Cloud & DevOps: AWS, Azure, Docker, Jenkins
+- Tools & Technologies: Git, GitHub, REST APIs
 
 - ## Connect With Me
 - [LinkedIn](https://www.linkedin.com/in/rishidshah/)

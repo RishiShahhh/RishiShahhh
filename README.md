@@ -15,6 +15,6 @@ I enjoy exploring new technologies, expanding my technical skills, and finding c
 - Cloud & DevOps: AWS, Azure, Docker, Jenkins
 - Tools & Technologies: Git, GitHub, REST APIs
 
-- ## Connect With Me
+## Connect With Me
 - [LinkedIn](https://www.linkedin.com/in/rishidshah/)
 - Location: Chicago, IL

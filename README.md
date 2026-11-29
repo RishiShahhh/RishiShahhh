@@ -1,4 +1,4 @@
-## # Hi, I'm Rishi Shah
+## Hi, I'm Rishi Shah
 
 ### Full Stack Developer at Zyra | Computer Science Student at UIC 
 

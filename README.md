@@ -15,6 +15,14 @@ I enjoy exploring new technologies, expanding my technical skills, and finding c
 - Cloud & DevOps: AWS, Azure, Docker, Jenkins
 - Tools & Technologies: Git, GitHub, REST APIs
 
+## Projects
+
+### [Chicago Time Machine](https://github.com/RishiShahhh/UIC-Time-Machine)
+An iOS augmented reality application that allows users to explore historical and present-day environments at UIC.
+
+### [Chicagoland Commuter](https://github.com/RishiShahhh/Chicagoland-Commuter)
+A work-in-progress trip planning application that compares public transportation, driving, and park-and-ride options throughout the Chicago metropolitan area.
+
 ## Connect With Me
 - [LinkedIn](https://www.linkedin.com/in/rishidshah/)
 - Location: Chicago, IL
